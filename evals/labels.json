@@ -1,0 +1,10 @@
+{
+  "test_discount_for_cart_of_100": "product_bug",
+  "test_user_without_name": "product_bug",
+  "test_create_order": "test_bug",
+  "test_search_is_case_insensitive": "test_bug",
+  "test_order_becomes_ready": "flaky",
+  "test_create_two_users": "flaky",
+  "test_payment": "environment",
+  "test_products_are_in_stock": "environment"
+}
